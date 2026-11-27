@@ -1,8 +1,8 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225040370
+# Name: SANJAY C
+# Date: 28/11/2026
 
 
 # AIM:
@@ -40,8 +40,9 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
+# DIAGRAM:
 
-
+<img width="1483" height="1010" alt="Screenshot 2026-10-21 144305" src="https://github.com/user-attachments/assets/8ed0e08f-dd4a-47fb-b76f-54a7df435182" />
 
 
 
@@ -59,6 +60,9 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+# DIAGRAM:
+
+<img width="1901" height="1001" alt="image" src="https://github.com/user-attachments/assets/122b2bca-e27c-4f68-9417-054e03f0bdcd" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -67,6 +71,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+# DIAGRAM:
 
 
 
@@ -79,8 +84,9 @@ organization of the layered architecture within any UML classifier, such as a so
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
 
+# DIAGRAM:
 
-
+<img width="1920" height="1080" alt="Screenshot (344)" src="https://github.com/user-attachments/assets/3989d966-0387-4075-ba1a-bca7287d7cf6" />
 
 
 
@@ -97,7 +103,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
-
+# DIAGRAM:
 
 
 
@@ -106,6 +112,8 @@ Describe the steps performed in a UML use case.
 A sequence diagram is a type of intera jon diagram because it describes how- and in what order a group of objects works together. These diagrams are used by software developers and business professionals to understand requirements for
 
 a new system or to document an existing process. Sequence diagrams are sometimes known as event diagrams or event scenarios.
+
+# DIAGRAM:
 
 
 # BENEFITS OF SEQUENCE DIAGRAM
