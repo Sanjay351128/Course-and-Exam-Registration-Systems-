@@ -73,6 +73,7 @@ Communication diagrams offer benefits similar to sequence diagrams, but they wil
 
 # DIAGRAM:
 
+<img width="1905" height="1000" alt="image" src="https://github.com/user-attachments/assets/cfbe5ce3-b0f3-4f95-a9d0-285e59b35817" />
 
 
 # PACKAGE DIAGRAM:
@@ -105,6 +106,7 @@ Describe the steps performed in a UML use case.
 
 # DIAGRAM:
 
+<img width="1902" height="1122" alt="image" src="https://github.com/user-attachments/assets/7b9a9b3f-7c30-4fdf-8667-2fec0d21259a" />
 
 
 # SEQUENCE DIAGRAM
@@ -114,6 +116,8 @@ A sequence diagram is a type of intera jon diagram because it describes how- and
 a new system or to document an existing process. Sequence diagrams are sometimes known as event diagrams or event scenarios.
 
 # DIAGRAM:
+
+<img width="1902" height="1000" alt="image" src="https://github.com/user-attachments/assets/85b81faa-75a6-4e9e-b58a-5eaebc472d63" />
 
 
 # BENEFITS OF SEQUENCE DIAGRAM
